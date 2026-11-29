@@ -41,9 +41,14 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 34 | Reels length: short vs long, what Instagram says | new (Instagram official announcements) | used: 2026-11-28 7pm |
 | 35 | Invoices for brand deals in India: what to put on one | new (India-focused; official sources only) | used: 2026-11-29 11am |
 | 36 | Instagram Close Friends & subscriptions: paid content for your biggest fans | new (Instagram Help Center / official pages) | used: 2026-11-29 7pm |
-| 37 | Pinned comments and replies: turn comments into the next reel | new (Instagram Help Center) | |
-| 38 | Ads for brand deals: what "partnership ads" mean for creators | new (Instagram/Meta official pages) | |
+| 37 | Pinned comments and replies: turn comments into the next reel | new (Instagram Help Center) | used: 2026-11-30 11am |
+| 38 | Ads for brand deals: what "partnership ads" mean for creators | new (Instagram/Meta official pages) | used: 2026-11-30 7pm |
 | 39 | Hashtags in 2026: why 5 targeted tags beat 30 | new (Instagram @Creators / official pages only) | |
 | 40 | Instagram search & SEO: get found by keywords, not luck | new (Instagram Help Center / official pages) | |
 | 41 | Saves and shares: the signals that push a reel to new people | new (Instagram official statements only) | |
 | 42 | Brand deal payments in India: getting paid on time (advance, milestones, follow-ups) | new (India-focused; official/legal-aid sources only) | |
+| 43 | Instagram Notes: the tiny status that gets DMs going | new (Instagram Help Center / official announcements) | |
+| 44 | Usage rights and whitelisting fees in India: charging when a brand reuses your content | new (India-focused; sourced numbers only) | |
+| 45 | YouTube Shorts monetisation in India: the YPP thresholds explained | new (India-focused; YouTube Help official pages only) | |
+| 46 | Reels templates: ride a trend in one tap | new (Instagram Help Center / official pages) | |
+| 47 | Instagram Live with a guest: grow with a co-host | new (Instagram Help Center) | |

@@ -1,0 +1,64 @@
+{
+ "style": "paper",
+ "topic": "Ads for brand deals: what \"partnership ads\" mean for creators",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://developers.facebook.com/docs/marketing-api/ad-creative/partnership-ads",
+  "https://www.socialmediatoday.com/news/meta-expands-creator-partnership-opportunities-for-brands/807691/"
+ ],
+ "explainer": [
+  {
+   "hi": "एक ब्रांड आपकी रील को ऐड बनाना चाहता है, पर ऐड पर नाम आपका होगा, ये क्या चक्कर है?",
+   "say": "A brand wants to turn your reel into an ad, but your name will be on the ad. What's going on?"
+  },
+  {
+   "hi": "सिंपल भाषा में, इसे पार्टनरशिप ऐड कहते हैं",
+   "say": "Simply put, it's called a partnership ad."
+  },
+  {
+   "hi": "पैसे ब्रांड लगाता है, पर ऐड आपके हैंडल से चलता है, आपकी आवाज़ में",
+   "say": "The brand pays, but the ad runs from your handle, in your voice."
+  },
+  {
+   "hi": "और Meta के मुताबिक, ऐसे ऐड्स नॉर्मल ऐड्स से औसतन तेरह परसेंट ज़्यादा क्लिक लाते हैं",
+   "say": "And according to Meta, these ads get thirteen percent more clicks than regular ads, on average."
+  },
+  {
+   "hi": "और हर कस्टमर की लागत उन्नीस परसेंट कम",
+   "say": "And the cost per customer is nineteen percent lower."
+  },
+  {
+   "hi": "सोचो, आपकी एक स्किनकेयर रील अच्छी चली, और ब्रांड DM करता है, क्या हम इसे ऐड बना सकते हैं?",
+   "say": "Picture it: one of your skincare reels does well, and the brand DMs: can we make this an ad?"
+  },
+  {
+   "hi": "अब सबसे बड़ा गेम चेंजर, आप ख़ुद ब्रांड को एक ऐड कोड भेज सकते हो, उसी से परमिशन मिलती है",
+   "say": "Now the biggest game changer: you can send the brand an ad code yourself. That's what gives permission."
+  },
+  {
+   "hi": "सबसे मज़ेदार बात, पोस्ट में ब्रांड टैग न भी हो, तब भी आप ऐड कोड शेयर कर सकते हो",
+   "say": "The craziest part: even if the brand isn't tagged in the post, you can still share an ad code."
+  },
+  {
+   "hi": "और ब्रांड्स अपने डैशबोर्ड में आपकी रील के व्यूज़, शेयर्स और सेव्स देख सकते हैं",
+   "say": "And brands can see your reel's views, shares and saves in their dashboard."
+  },
+  {
+   "hi": "तो करना क्या है? पहले, ऐड के लिए अलग फ़ीस माँगो, पोस्ट की फ़ीस अलग",
+   "say": "So what do you do? First, ask for a separate fee for the ad, apart from the post fee."
+  },
+  {
+   "hi": "फिर लिखकर तय करो, ऐड कितने दिन चलेगा",
+   "say": "Then agree in writing how many days the ad will run."
+  },
+  {
+   "hi": "आपकी रील, ब्रांड का ऐड, पर नाम आपका",
+   "say": "Your reel, the brand's ad, but your name."
+  },
+  {
+   "hi": "ऐसी और टिप्स के लिए फॉलो करो, और ये रील उस दोस्त को भेजो जिसे ब्रांड्स DM करते हैं",
+   "say": "Follow for more tips like this, and send this reel to the friend brands keep DMing."
+  }
+ ]
+}
