@@ -45,10 +45,15 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 38 | Ads for brand deals: what "partnership ads" mean for creators | new (Instagram/Meta official pages) | used: 2026-11-30 7pm |
 | 39 | Hashtags in 2026: why 5 targeted tags beat 30 | new (Instagram @Creators / official pages only) | used: 2026-12-01 11am |
 | 40 | Instagram search & SEO: get found by keywords, not luck | new (Instagram Help Center / official pages) | used: 2026-12-01 7pm |
-| 41 | Saves and shares: the signals that push a reel to new people | new (Instagram official statements only) | |
-| 42 | Brand deal payments in India: getting paid on time (advance, milestones, follow-ups) | new (India-focused; official/legal-aid sources only) | |
+| 41 | Saves and shares: the signals that push a reel to new people | new (Instagram official statements only) | used: 2026-12-02 11am |
+| 42 | Brand deal payments in India: getting paid on time (advance, milestones, follow-ups) | new (India-focused; official/legal-aid sources only) | used: 2026-12-02 7pm |
 | 43 | Instagram Notes: the tiny status that gets DMs going | new (Instagram Help Center / official announcements) | |
 | 44 | Usage rights and whitelisting fees in India: charging when a brand reuses your content | new (India-focused; sourced numbers only) | |
 | 45 | YouTube Shorts monetisation in India: the YPP thresholds explained | new (India-focused; YouTube Help official pages only) | |
 | 46 | Reels templates: ride a trend in one tap | new (Instagram Help Center / official pages) | |
 | 47 | Instagram Live with a guest: grow with a co-host | new (Instagram Help Center) | |
+| 48 | Udyam registration for creators: free, online, and why it helps you get paid (India) | new (India-focused; udyamregistration.gov.in / Ministry of MSME only) | |
+| 49 | Watch time: why the first 3 seconds and the replay matter (Instagram's own words) | new (Instagram official statements only) | |
+| 50 | Instagram's "Your Algorithm" / interest controls: what viewers see and why | new (Instagram official announcements) | |
+| 51 | Creator burnout: posting less without losing reach | new (official platform statements / reputable surveys only) | |
+| 52 | PAN, bank and UPI: setting up to receive brand payments in India | new (India-focused; official sources only) | |
