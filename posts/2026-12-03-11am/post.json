@@ -1,0 +1,60 @@
+{
+ "style": "paper",
+ "topic": "Instagram Notes: the tiny status that gets DMs going",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://buffer.com/resources/instagram-notes/",
+  "https://techcrunch.com/2022/06/23/instagram-tests-a-new-feature-to-quickly-share-notes-with-friends/"
+ ],
+ "explainer": [
+  {
+   "hi": "DM में कोई बात ही नहीं करता? इनबॉक्स में ऊपर देखो, एक छोटा सा फ़ीचर बात शुरू करवाता है",
+   "say": "Nobody talks to you in DMs? Look at the top of your inbox: a tiny feature starts the talk."
+  },
+  {
+   "hi": "सिंपल भाषा में, Notes मतलब इनबॉक्स के ऊपर आपकी फ़ोटो पर एक छोटा सा स्टेटस, बस साठ कैरेक्टर",
+   "say": "Simply put, a Note is a tiny status on your photo at the top of the inbox, just sixty characters."
+  },
+  {
+   "hi": "और ये चौबीस घंटे में अपने आप गायब हो जाता है",
+   "say": "And it disappears on its own in twenty-four hours."
+  },
+  {
+   "hi": "इसे वो फॉलोअर्स देखते हैं जिन्हें आप भी फॉलो करते हो, या आपके क्लोज़ फ्रेंड्स",
+   "say": "It's seen by followers you follow back, or by your close friends."
+  },
+  {
+   "hi": "और कोई रिप्लाई करे, तो वो सीधा मैसेज बनकर आपके DM में आता है",
+   "say": "And when someone replies, it arrives as a message in your DMs."
+  },
+  {
+   "hi": "सोचो, आप पुणे में फ़ूड क्रिएटर हो, नई रील डाली, पर आपके सबसे पक्के फ़ैन्स ने देखी ही नहीं",
+   "say": "Picture it: you're a food creator in Pune. New reel is up, but your truest fans never saw it."
+  },
+  {
+   "hi": "अब गेम चेंजर, Note में लिखो नई रील आ गई, और करीबी लोग इनबॉक्स खोलते ही देख लेंगे",
+   "say": "Now the game changer: write 'new reel is up' in a Note, and your close people see it the moment they open the inbox."
+  },
+  {
+   "hi": "सबसे मज़ेदार बात, Instagram के हेड ने कहा, Notes का इस्तेमाल बहुत तेज़ी से बढ़ा है, ख़ासकर यंग लोगों में",
+   "say": "The craziest part: Instagram's head said Notes usage has grown at a wild pace, especially among young people."
+  },
+  {
+   "hi": "तो करना क्या है? पहले, Note में एक सवाल पूछो, जैसे पुणे में बेस्ट मिसल कहाँ मिलती है",
+   "say": "So what do you do? First, ask a question in your Note, like where's the best misal in Pune?"
+  },
+  {
+   "hi": "फिर लिखो, रिप्लाई करो, मैं DM में रेसिपी भेजूँगा, हर रिप्लाई एक नई बातचीत है",
+   "say": "Then write: reply and I'll DM you the recipe. Every reply is a new conversation."
+  },
+  {
+   "hi": "रील से लोग आते हैं, Notes से बात शुरू होती है",
+   "say": "Reels bring people in. Notes start the conversation."
+  },
+  {
+   "hi": "ऐसी और टिप्स के लिए फॉलो करो, और ये रील उस दोस्त को भेजो जिसका DM सूना पड़ा है",
+   "say": "Follow for more tips like this, and send this reel to the friend whose DMs are quiet."
+  }
+ ]
+}

@@ -47,8 +47,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 40 | Instagram search & SEO: get found by keywords, not luck | new (Instagram Help Center / official pages) | used: 2026-12-01 7pm |
 | 41 | Saves and shares: the signals that push a reel to new people | new (Instagram official statements only) | used: 2026-12-02 11am |
 | 42 | Brand deal payments in India: getting paid on time (advance, milestones, follow-ups) | new (India-focused; official/legal-aid sources only) | used: 2026-12-02 7pm |
-| 43 | Instagram Notes: the tiny status that gets DMs going | new (Instagram Help Center / official announcements) | |
-| 44 | Usage rights and whitelisting fees in India: charging when a brand reuses your content | new (India-focused; sourced numbers only) | |
+| 43 | Instagram Notes: the tiny status that gets DMs going | new (Instagram Help Center / official announcements) | used: 2026-12-03 11am |
+| 44 | Usage rights and whitelisting fees in India: charging when a brand reuses your content | new (India-focused; sourced numbers only) | used: 2026-12-03 7pm |
 | 45 | YouTube Shorts monetisation in India: the YPP thresholds explained | new (India-focused; YouTube Help official pages only) | |
 | 46 | Reels templates: ride a trend in one tap | new (Instagram Help Center / official pages) | |
 | 47 | Instagram Live with a guest: grow with a co-host | new (Instagram Help Center) | |
