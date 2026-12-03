@@ -49,8 +49,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 42 | Brand deal payments in India: getting paid on time (advance, milestones, follow-ups) | new (India-focused; official/legal-aid sources only) | used: 2026-12-02 7pm |
 | 43 | Instagram Notes: the tiny status that gets DMs going | new (Instagram Help Center / official announcements) | used: 2026-12-03 11am |
 | 44 | Usage rights and whitelisting fees in India: charging when a brand reuses your content | new (India-focused; sourced numbers only) | used: 2026-12-03 7pm |
-| 45 | YouTube Shorts monetisation in India: the YPP thresholds explained | new (India-focused; YouTube Help official pages only) | |
-| 46 | Reels templates: ride a trend in one tap | new (Instagram Help Center / official pages) | |
+| 45 | YouTube Shorts monetisation in India: the YPP thresholds explained | new (India-focused; YouTube Help official pages only) | used: 2026-12-04 11am |
+| 46 | Reels templates: ride a trend in one tap | new (Instagram Help Center / official pages) | used: 2026-12-04 7pm |
 | 47 | Instagram Live with a guest: grow with a co-host | new (Instagram Help Center) | |
 | 48 | Udyam registration for creators: free, online, and why it helps you get paid (India) | new (India-focused; udyamregistration.gov.in / Ministry of MSME only) | |
 | 49 | Watch time: why the first 3 seconds and the replay matter (Instagram's own words) | new (Instagram official statements only) | |
