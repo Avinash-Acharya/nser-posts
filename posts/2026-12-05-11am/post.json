@@ -1,0 +1,36 @@
+{
+ "style": "paper",
+ "topic": "Instagram Live with a guest: grow with a co-host",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://about.instagram.com/blog/tips-and-tricks/instagram-live-tips-tricks",
+  "https://about.instagram.com/blog/announcements/doubling-up-on-instagram-live-with-live-rooms"
+ ],
+ "explainer": [
+  {"hi": "अकेले लाइव जाते हो, और कोई आता ही नहीं? किसी को साथ बुला लो",
+   "say": "You go live alone and nobody shows up? Bring someone along."},
+  {"hi": "सिंपल भाषा में, इंस्टाग्राम लाइव पर आप तीन को-होस्ट तक साथ ला सकते हो",
+   "say": "Simply put, on Instagram Live you can bring up to three co-hosts with you."},
+  {"hi": "और इंस्टाग्राम के मुताबिक़, गेस्ट के फ़ॉलोअर्स को भी नोटिफ़िकेशन जा सकता है",
+   "say": "And according to Instagram, the guest's followers can get notified too."},
+  {"hi": "सोचो, आप जयपुर में फ़िटनेस क्रिएटर हो, और एक न्यूट्रिशन क्रिएटर के साथ लाइव सवाल जवाब करते हो",
+   "say": "Picture it: you're a fitness creator in Jaipur, doing a live Q and A with a nutrition creator."},
+  {"hi": "उसकी ऑडियंस आपको देखती है, आपकी ऑडियंस उसे, दोनों तरफ़ नए लोग",
+   "say": "Her audience sees you, your audience sees her. New people on both sides."},
+  {"hi": "अब गेम चेंजर, लाइव पहले से शेड्यूल कर सकते हो, ताकि लोगों को रिमाइंडर मिले",
+   "say": "Now the game changer: you can schedule a live in advance, so people get reminders."},
+  {"hi": "सबसे मज़ेदार बात, लाइव ख़त्म होने के बाद उसे रील बनाकर प्रोफ़ाइल पर शेयर कर सकते हो",
+   "say": "The craziest part: after the live ends, you can share it as a reel on your profile."},
+  {"hi": "तो करना क्या है? पहले, ऐसा क्रिएटर चुनो जिसकी ऑडियंस आपसे मिलती है, और आप दोनों एक दूसरे को फ़ॉलो करते हो",
+   "say": "So what do you do? First, pick a creator whose audience matches yours, and you both follow each other."},
+  {"hi": "फिर लाइव शुरू करो, ऐड पीपल आइकन दबाओ, यूज़रनेम सर्च करो, और रिक्वेस्ट भेजो",
+   "say": "Then start the live, tap the Add people icon, search their username and send the request."},
+  {"hi": "आख़िर में, लाइव को रील बनाकर शेयर करो, ताकि जो लाइव मिस कर गए, वो भी देखें",
+   "say": "Finally, share the live as a reel, so people who missed it can watch too."},
+  {"hi": "अकेले लाइव, एक ऑडियंस, साथ में लाइव, दो ऑडियंस",
+   "say": "Live alone, one audience. Live together, two audiences."},
+  {"hi": "ऐसी टिप्स के लिए फॉलो करो, और ये रील उस क्रिएटर दोस्त को भेजो जिसके साथ लाइव जाना है",
+   "say": "Follow for tips like this, and send this reel to the creator friend you want to go live with."}
+ ]
+}
