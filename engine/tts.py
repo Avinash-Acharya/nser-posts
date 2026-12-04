@@ -34,7 +34,9 @@ def tighten(a, sr, keep=0.14, th_rel=0.04):
     f = int(.004 * sr)
     for o in out:
         if len(o) > 2 * f: o[:f] *= np.linspace(0, 1, f); o[-f:] *= np.linspace(1, 0, f)
-    return np.concatenate(out).astype(np.float32)
+    r = np.concatenate(out).astype(np.float32); g = int(.04 * sr)   # softer last 40 ms: a clipped ending doesn't click
+    if len(r) > 3 * g: r[-g:] *= np.linspace(1, 0, g) ** 1.5
+    return r
 chunks, beats, t, SR = [], [], 0.0, 24000
 BEATS = post.get("explainer") or post["reel"]
 # Ready-made voices (Hindi from Avinash's PC, or Google voices) win over Kokoro when they're there
