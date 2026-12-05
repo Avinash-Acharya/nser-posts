@@ -1,0 +1,64 @@
+{
+ "style": "paper",
+ "topic": "Instagram's \"Your Algorithm\": see and change what Reels shows you",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://techcrunch.com/2025/12/10/instagrams-new-your-algorithm-tool-gives-you-more-control-over-the-reels-you-see",
+  "https://www.socialmediatoday.com/news/instagram-rolls-out-algorithm-control-option-to-all-english-speaking-users/809524/"
+ ],
+ "explainer": [
+  {
+   "hi": "आपकी रील फ़ीड में बार बार वही चीज़ें क्यों आती हैं? अब इंस्टाग्राम ख़ुद बताता है",
+   "say": "Why does your Reels feed keep showing the same stuff? Now Instagram tells you itself."
+  },
+  {
+   "hi": "सिंपल भाषा में, योर एल्गोरिदम एक पेज है, जो दिखाता है आपको क्या पसंद है",
+   "say": "Simply put, Your Algorithm is a page that shows what you're into."
+  },
+  {
+   "hi": "दिसंबर दो हज़ार पच्चीस में अमेरिका से शुरू, जनवरी दो हज़ार छब्बीस से दुनिया भर में इंग्लिश में",
+   "say": "It started in the US in December 2025, and since January 2026 it's worldwide in English."
+  },
+  {
+   "hi": "सोचो, रात को रील्स देखते हुए, आप ऊपर दाईं तरफ़ दो लाइन और दिल वाला आइकन दबाते हो",
+   "say": "Picture it: watching Reels at night, you tap the top-right icon with two lines and hearts."
+  },
+  {
+   "hi": "ऊपर एक छोटी समरी, कि लेटली आप किसमें इंटरेस्टेड हो, और नीचे आपके टॉपिक्स की लिस्ट",
+   "say": "At the top, a short summary of what you've been into lately, and below it, your list of topics."
+  },
+  {
+   "hi": "अब गेम चेंजर, टॉपिक ज़्यादा या कम चुनो, और नया टॉपिक टाइप करके जोड़ दो",
+   "say": "Now the game changer: pick topics to see more or less of, and type in a new one."
+  },
+  {
+   "hi": "सबसे मज़ेदार बात, ये समरी आप अपनी स्टोरी पर भी शेयर कर सकते हो",
+   "say": "The craziest part: you can even share this summary to your Story."
+  },
+  {
+   "hi": "क्रिएटर के लिए मतलब? आपके व्यूअर्स अब ख़ुद चुन रहे हैं कौन से टॉपिक्स दिखें",
+   "say": "What it means for creators: your viewers now choose which topics they see."
+  },
+  {
+   "hi": "तो करना क्या है? पहले, अपना योर एल्गोरिदम खोलो, और अपने निश का टॉपिक जोड़ो, ताकि ट्रेंड्स दिखें",
+   "say": "So what do you do? First, open your own Your Algorithm and add your niche's topic, so you see its trends."
+  },
+  {
+   "hi": "फिर, हर रील एक साफ़ टॉपिक पर बनाओ, ताकि देखते ही समझ आए रील किस बारे में है",
+   "say": "Then, make every reel about one clear topic, so it's obvious what it's about."
+  },
+  {
+   "hi": "आख़िर में, अपनी समरी स्टोरी पर डालो, और फ़ॉलोअर्स से उनकी समरी पूछो",
+   "say": "Finally, post your summary to your Story and ask followers for theirs."
+  },
+  {
+   "hi": "पहले एल्गोरिदम आपको चुनता था, अब आप एल्गोरिदम को चुनते हो",
+   "say": "The algorithm used to choose for you. Now you choose the algorithm."
+  },
+  {
+   "hi": "फॉलो करो, और ये रील उस दोस्त को भेजो जो कहता है मेरी फ़ीड ख़राब हो गई",
+   "say": "Follow, and send this reel to the friend who keeps saying their feed is ruined."
+  }
+ ]
+}

@@ -53,8 +53,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 46 | Reels templates: ride a trend in one tap | new (Instagram Help Center / official pages) | used: 2026-12-04 7pm |
 | 47 | Instagram Live with a guest: grow with a co-host | new (Instagram Help Center) | used: 2026-12-05 11am |
 | 48 | Udyam registration for creators: free, online, and why it helps you get paid (India) | new (India-focused; udyamregistration.gov.in / Ministry of MSME only) | used: 2026-12-05 7pm |
-| 49 | Watch time: why the first 3 seconds and the replay matter (Instagram's own words) | new (Instagram official statements only) | |
-| 50 | Instagram's "Your Algorithm" / interest controls: what viewers see and why | new (Instagram official announcements) | |
+| 49 | Watch time: why the first 3 seconds and the replay matter (Instagram's own words) | new (Instagram official statements only) | used: 2026-12-06 11am |
+| 50 | Instagram's "Your Algorithm" / interest controls: what viewers see and why | new (Instagram official announcements) | used: 2026-12-06 7pm |
 | 51 | Creator burnout: posting less without losing reach | new (official platform statements / reputable surveys only) | |
 | 52 | PAN, bank and UPI: setting up to receive brand payments in India | new (India-focused; official sources only) | |
 | 53 | Instagram "Add Yours" stickers: start a chain your audience joins | new (Instagram Help Center / official pages) | |
