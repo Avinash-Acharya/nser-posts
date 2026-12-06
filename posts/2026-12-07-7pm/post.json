@@ -1,0 +1,66 @@
+{
+ "style": "paper",
+ "topic": "PAN, bank and UPI: setting up to receive brand payments in India",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://www.incometaxindia.gov.in/w/what-is-the-rate-of-tax-if-provisions-of-section-206aa-are-applicable-",
+  "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/Instant%20e-PAN-faq",
+  "https://incometaxindia.gov.in/tax-services/instant-e-pan",
+  "https://en.wikipedia.org/wiki/Unified_Payments_Interface"
+ ],
+ "explainer": [
+  {
+   "hi": "ब्रांड आपको पेमेंट भेजना चाहता है, पर आपके पास पैन कार्ड ही नहीं है?",
+   "say": "A brand wants to pay you, but you don't even have a PAN card?"
+  },
+  {
+   "hi": "सिंपल भाषा में, पेमेंट लेने के लिए तीन चीज़ें चाहिए, पैन, बैंक अकाउंट और यूपीआई",
+   "say": "Simply put, you need three things to get paid: PAN, a bank account and UPI."
+  },
+  {
+   "hi": "इनकम टैक्स डिपार्टमेंट के मुताबिक, पैन नहीं दिया तो टीडीएस कम से कम बीस परसेंट कटता है",
+   "say": "Per the Income Tax Department, if you don't give your PAN, TDS is cut at twenty percent or more."
+  },
+  {
+   "hi": "सोचिए, दस हज़ार की डील, और सीधे दो हज़ार कट गए",
+   "say": "Picture it: a ten-thousand-rupee deal, and two thousand cut straight away."
+  },
+  {
+   "hi": "अब सबसे बड़ा गेम चेंजर, इंस्टेंट ई-पैन, बिल्कुल फ्री",
+   "say": "Now the biggest game changer: instant e-PAN, completely free."
+  },
+  {
+   "hi": "बस चाहिए आधार, आधार से लिंक मोबाइल नंबर, और डिजिलॉकर",
+   "say": "All you need is Aadhaar, the mobile number linked to it, and DigiLocker."
+  },
+  {
+   "hi": "इनकम टैक्स के ई-फाइलिंग पोर्टल पर ओटीपी डालो, और पैन डिजिटल रूप में मिल जाता है",
+   "say": "Enter the OTP on the income tax e-filing portal, and you get your PAN in digital form."
+  },
+  {
+   "hi": "और सबसे मज़ेदार बात, यूपीआई में एक ही ऐप में कई बैंक अकाउंट जोड़ सकते हो",
+   "say": "And the craziest part: with UPI you can link several bank accounts in one app."
+  },
+  {
+   "hi": "तो पहला, पैन बनाओ और डील से पहले ही ब्रांड को दे दो",
+   "say": "So first, get your PAN and give it to the brand before the deal."
+  },
+  {
+   "hi": "दूसरा, क्रिएटर कमाई के लिए एक अलग बैंक अकाउंट रखो",
+   "say": "Second, keep a separate bank account for your creator income."
+  },
+  {
+   "hi": "तीसरा, उसी अकाउंट की यूपीआई आईडी अपने इनवॉइस पर लिखो",
+   "say": "Third, put that account's UPI ID on your invoice."
+  },
+  {
+   "hi": "याद रखो, पैन तैयार, तो पेमेंट तैयार",
+   "say": "Remember: PAN ready means payment ready."
+  },
+  {
+   "hi": "ऐसी और टिप्स के लिए फॉलो करो, और ये रील उस दोस्त को भेजो जिसकी पहली ब्रांड डील आने वाली है",
+   "say": "Follow for more tips like this, and send this to a friend whose first brand deal is coming."
+  }
+ ]
+}

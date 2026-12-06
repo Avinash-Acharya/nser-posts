@@ -55,8 +55,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 48 | Udyam registration for creators: free, online, and why it helps you get paid (India) | new (India-focused; udyamregistration.gov.in / Ministry of MSME only) | used: 2026-12-05 7pm |
 | 49 | Watch time: why the first 3 seconds and the replay matter (Instagram's own words) | new (Instagram official statements only) | used: 2026-12-06 11am |
 | 50 | Instagram's "Your Algorithm" / interest controls: what viewers see and why | new (Instagram official announcements) | used: 2026-12-06 7pm |
-| 51 | Creator burnout: posting less without losing reach | new (official platform statements / reputable surveys only) | |
-| 52 | PAN, bank and UPI: setting up to receive brand payments in India | new (India-focused; official sources only) | |
+| 51 | Creator burnout: posting less without losing reach | new (official platform statements / reputable surveys only) | used: 2026-12-07 11am |
+| 52 | PAN, bank and UPI: setting up to receive brand payments in India | new (India-focused; official sources only) | used: 2026-12-07 7pm |
 | 53 | Instagram "Add Yours" stickers: start a chain your audience joins | new (Instagram Help Center / official pages) | |
 | 54 | Brand deal briefs: what to ask before you say yes (deliverables, deadlines, revisions) | new (India-focused; official/legal-aid sources only) | |
 | 55 | YouTube Shorts vs long videos: how one feeds the other (YouTube's own words) | new (YouTube Help / official blog only) | |
