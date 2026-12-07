@@ -57,8 +57,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 50 | Instagram's "Your Algorithm" / interest controls: what viewers see and why | new (Instagram official announcements) | used: 2026-12-06 7pm |
 | 51 | Creator burnout: posting less without losing reach | new (official platform statements / reputable surveys only) | used: 2026-12-07 11am |
 | 52 | PAN, bank and UPI: setting up to receive brand payments in India | new (India-focused; official sources only) | used: 2026-12-07 7pm |
-| 53 | Instagram "Add Yours" stickers: start a chain your audience joins | new (Instagram Help Center / official pages) | |
-| 54 | Brand deal briefs: what to ask before you say yes (deliverables, deadlines, revisions) | new (India-focused; official/legal-aid sources only) | |
+| 53 | Instagram "Add Yours" stickers: start a chain your audience joins | new (Instagram Help Center / official pages) | used: 2026-12-08 11am |
+| 54 | Brand deal briefs: what to ask before you say yes (deliverables, deadlines, revisions) | new (India-focused; official/legal-aid sources only) | used: 2026-12-08 7pm |
 | 55 | YouTube Shorts vs long videos: how one feeds the other (YouTube's own words) | new (YouTube Help / official blog only) | |
 | 56 | Instagram Insights: reading "non-followers reached" to see if you're growing | new (Instagram Help Center) | |
 | 57 | Collab with small brands in your city: local D2C deals in India | new (India-focused; sourced numbers only) | |
