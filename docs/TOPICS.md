@@ -59,7 +59,13 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 52 | PAN, bank and UPI: setting up to receive brand payments in India | new (India-focused; official sources only) | used: 2026-12-07 7pm |
 | 53 | Instagram "Add Yours" stickers: start a chain your audience joins | new (Instagram Help Center / official pages) | used: 2026-12-08 11am |
 | 54 | Brand deal briefs: what to ask before you say yes (deliverables, deadlines, revisions) | new (India-focused; official/legal-aid sources only) | used: 2026-12-08 7pm |
-| 55 | YouTube Shorts vs long videos: how one feeds the other (YouTube's own words) | new (YouTube Help / official blog only) | |
-| 56 | Instagram Insights: reading "non-followers reached" to see if you're growing | new (Instagram Help Center) | |
+| 55 | YouTube Shorts vs long videos: how one feeds the other (YouTube's own words) | new (YouTube Help / official blog only) | used: 2026-12-09 11am |
+| 56 | Instagram Insights: reading "non-followers reached" to see if you're growing | new (Instagram Help Center) | used: 2026-12-09 7pm |
 | 57 | Collab with small brands in your city: local D2C deals in India | new (India-focused; sourced numbers only) | |
 | 58 | Instagram comment keywords and hidden words: keep your comments clean | new (Instagram Help Center) | |
+| 59 | Sends per reach: why DMs of your reel matter more than likes (Instagram's own words) | new (Instagram official statements only) | |
+| 60 | Brand deal red flags in India: spotting fake brand DMs and scams | new (India-focused; official/government cyber-safety sources only) | |
+| 61 | YouTube Shorts remix and "use this sound": riding others' videos the right way | new (YouTube Help official pages only) | |
+| 62 | Regional-language captions and subtitles: reaching more of India | new (India-focused; official platform help pages only) | |
+| 63 | Instagram "Reels in profile grid" and pinned posts: make your profile a portfolio | new (Instagram Help Center) | |
+| 64 | Creator collabs with brands' own Instagram accounts: what a Collab post means for reach | new (Instagram Help Center / official pages) | |
