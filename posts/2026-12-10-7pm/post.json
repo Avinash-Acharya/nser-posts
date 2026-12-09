@@ -1,0 +1,65 @@
+{
+ "style": "paper",
+ "topic": "Instagram Hidden Words: keep your comments clean",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://about.instagram.com/blog/announcements/introducing-new-tools-to-protect-our-community-from-abuse",
+  "https://about.instagram.com/blog/announcements/creator-safety-tools/",
+  "https://about.fb.com/news/2022/10/protecting-people-on-instagram-from-abuse/"
+ ],
+ "explainer": [
+  {
+   "hi": "रील वायरल हुई, और कमेंट्स में गालियाँ और स्पैम? एक सेटिंग से ये छुप जाते हैं",
+   "say": "Reel went viral and the comments are full of abuse and spam? One setting hides them."
+  },
+  {
+   "hi": "सिंपल भाषा में, हिडन वर्ड्स एक फ़िल्टर है, जो गंदे कमेंट्स और मैसेज रिक्वेस्ट्स को अपने आप छुपा देता है",
+   "say": "Simply put, Hidden Words is a filter that automatically hides nasty comments and message requests."
+  },
+  {
+   "hi": "इंस्टाग्राम ने इसे अप्रैल दो हज़ार इक्कीस में लॉन्च किया, और आप अपनी लिस्ट बना सकते हो, शब्द, लाइन, इमोजी भी",
+   "say": "Instagram launched it in April 2021, and you can build your own list: words, phrases, emojis too."
+  },
+  {
+   "hi": "और अक्टूबर दो हज़ार बाईस में इसमें बांग्ला, मराठी, तेलुगु और तमिल भी जुड़ गईं",
+   "say": "And in October 2022 it added Bengali, Marathi, Telugu and Tamil."
+  },
+  {
+   "hi": "सोचिए, आपकी रील पर हज़ारों कमेंट्स, और बीच में कोई लिख रहा है, फ्री फॉलोअर्स के लिए डीएम करो",
+   "say": "Picture it: thousands of comments on your reel, and in between someone writes, DM for free followers."
+  },
+  {
+   "hi": "आप डिलीट करते करते थक जाते हो, और आपकी असली ऑडियंस वो कचरा पढ़ती रहती है",
+   "say": "You get tired of deleting, and your real audience keeps reading that junk."
+  },
+  {
+   "hi": "अब सबसे बड़ा गेम चेंजर, इंस्टाग्राम के मुताबिक इसे ऑन करने वालों को चालीस परसेंट कम बुरे कमेंट्स दिखे",
+   "say": "Now the biggest game changer: Instagram says people who turned it on saw 40% fewer comments that might be offensive."
+  },
+  {
+   "hi": "और सबसे मज़ेदार बात, ये गलत स्पेलिंग वाले शब्द भी पकड़ता है, जैसे आई की जगह एक लिखना",
+   "say": "And the craziest part: it catches misspelled words too, like writing a one instead of an i."
+  },
+  {
+   "hi": "तो पहला, सेटिंग्स में हिडन वर्ड्स खोलो, और कमेंट्स और मैसेज दोनों के लिए ऑन करो",
+   "say": "So first, open Hidden Words in settings and turn it on for both comments and messages."
+  },
+  {
+   "hi": "दूसरा, अपनी लिस्ट में वो शब्द डालो जो बार बार दिखते हैं, जैसे फ्री फॉलोअर्स",
+   "say": "Second, add the words you keep seeing to your list, like free followers."
+  },
+  {
+   "hi": "तीसरा, हफ्ते में एक बार हिडन रिक्वेस्ट्स चेक करो, कहीं किसी ब्रांड का मैसेज वहाँ ना फँसा हो",
+   "say": "Third, check hidden requests once a week, in case a brand's message got stuck there."
+  },
+  {
+   "hi": "कमेंट्स आपकी दुकान हैं, कचरा बाहर रखो",
+   "say": "Your comments are your shop. Keep the junk outside."
+  },
+  {
+   "hi": "ऐसी और टिप्स के लिए फॉलो करो, और ये रील उस दोस्त को भेजो जिसके कमेंट्स में स्पैम भरा है",
+   "say": "Follow for more tips like this, and send this reel to a friend whose comments are full of spam."
+  }
+ ]
+}
