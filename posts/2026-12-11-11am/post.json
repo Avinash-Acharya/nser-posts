@@ -1,0 +1,66 @@
+{
+ "style": "paper",
+ "topic": "Fake brand DMs and scams: red flags for Indian creators",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1982936",
+  "https://www.meta.com/help/policies/1273750300141929/",
+  "https://sancharsaathi.gov.in/SancharSaathiDocuments/KeepYourselfAwareDocuments/FakeJobCalls.pdf",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1988272"
+ ],
+ "explainer": [
+  {
+   "hi": "ब्रांड का डीएम आया, बड़ी डील, बस पहले ये लिंक खोलो? रुको",
+   "say": "A brand DMs you: big deal, just open this link first? Stop."
+  },
+  {
+   "hi": "सिंपल भाषा में, जो मैसेज पैसे, पासवर्ड या ओटीपी माँगे, वो डील नहीं, स्कैम है",
+   "say": "Simply put: a message that asks for money, your password or an OTP is not a deal, it's a scam."
+  },
+  {
+   "hi": "दिसंबर दो हज़ार तेईस में सरकार ने ऐसे टास्क फ्रॉड की सौ से ज़्यादा वेबसाइट्स ब्लॉक कीं",
+   "say": "In December 2023 the government blocked over 100 websites running task frauds like this."
+  },
+  {
+   "hi": "तरीका सिंपल है, वीडियो लाइक करो, सब्सक्राइब करो, मैप्स पर रेटिंग दो, और हर टास्क के पैसे",
+   "say": "The trick is simple: like videos, subscribe, rate places on Maps, and get paid per task."
+  },
+  {
+   "hi": "सोचिए, आप एक छोटे क्रिएटर हो, पहले दिन सच में थोड़ा कमीशन आ भी जाता है",
+   "say": "Picture it: you're a small creator, and on day one a little commission really does come in."
+  },
+  {
+   "hi": "फिर बोलते हैं, बड़ा टास्क है, पहले पैसे जमा करो, और बड़ी रकम जाते ही सब फ्रीज़",
+   "say": "Then they say: bigger task, deposit money first. And once a big amount goes in, it's all frozen."
+  },
+  {
+   "hi": "अब गेम चेंजर, मेटा कहता है, पैसे माँगने या अकाउंट बैन की धमकी वाले मैसेज पर भरोसा मत करो",
+   "say": "Now the game changer: Meta says don't trust messages demanding money or threatening to ban your account."
+  },
+  {
+   "hi": "और सबसे मज़ेदार बात, मेटा के असली ईमेल इंस्टाग्राम डॉट कॉम जैसे डोमेन से आते हैं, जीमेल से नहीं",
+   "say": "And the craziest part: real Meta emails come from domains like instagram.com, not from Gmail."
+  },
+  {
+   "hi": "तो पहला, ब्रांड की वेबसाइट और ऑफिशियल ईमेल चेक करो, फ्री ईमेल, खतरे की घंटी",
+   "say": "So first, check the brand's website and official email. A free email address is a warning sign."
+  },
+  {
+   "hi": "दूसरा, डील के लिए कभी पैसे मत भरो, और ओटीपी या पासवर्ड किसी को मत दो",
+   "say": "Second, never pay to get a deal, and never give anyone your OTP or password."
+  },
+  {
+   "hi": "तीसरा, फँस गए तो तुरंत उन्नीस सौ तीस पर कॉल करो, या साइबर क्राइम पोर्टल पर रिपोर्ट करो",
+   "say": "Third, if you got caught, call 1930 right away or report it on the cybercrime portal."
+  },
+  {
+   "hi": "ब्रांड आपको पैसे देता है, जो आपसे पैसे माँगे, वो ब्रांड नहीं",
+   "say": "A brand pays you. Whoever asks you for money is not a brand."
+  },
+  {
+   "hi": "फॉलो करो, और ये रील उस दोस्त को भेजो जिसे रोज़ ब्रांड डील के डीएम आते हैं",
+   "say": "Follow, and send this reel to the friend who gets brand deal DMs every day."
+  }
+ ]
+}
