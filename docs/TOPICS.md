@@ -66,10 +66,14 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 59 | Sends per reach: why DMs of your reel matter more than likes (Instagram's own words) | new (Instagram official statements only) | skipped 2026-12-10: same angle as 2026-12-02 11am (sends per reach); not before Jan 2027 |
 | 60 | Brand deal red flags in India: spotting fake brand DMs and scams | new (India-focused; official/government cyber-safety sources only) | used: 2026-12-11 11am |
 | 61 | YouTube Shorts remix and "use this sound": riding others' videos the right way | new (YouTube Help official pages only) | used: 2026-12-11 7pm |
-| 62 | Regional-language captions and subtitles: reaching more of India | new (India-focused; official platform help pages only) | |
-| 63 | Instagram "Reels in profile grid" and pinned posts: make your profile a portfolio | new (Instagram Help Center) | |
+| 62 | Regional-language captions and subtitles: reaching more of India | new (India-focused; official platform help pages only) | used: 2026-12-12 11am |
+| 63 | Instagram "Reels in profile grid" and pinned posts: make your profile a portfolio | new (Instagram Help Center) | used: 2026-12-12 7pm |
 | 64 | Creator collabs with brands' own Instagram accounts: what a Collab post means for reach | new (Instagram Help Center / official pages) | |
 | 65 | Instagram Stories highlights: turn old stories into a permanent menu | new (Instagram Help Center) | |
 | 66 | YouTube community posts: keep subscribers warm between videos | new (YouTube Help official pages only) | |
 | 67 | Brand deal exclusivity clauses in India: what "no competitor for 30 days" costs you | new (India-focused; official/legal-aid sources only) | |
 | 68 | Instagram Reels drafts and scheduling: plan posts without posting live | new (Instagram Help Center) | |
+| 69 | YouTube automatic dubbing: one video, many languages (India) | new (India-focused; YouTube Help official pages only) | |
+| 70 | Brand deal deliverables in India: what "1 reel + 3 stories" should really include | new (India-focused; official/legal-aid sources only) | |
+| 71 | Instagram Stories links: sending followers to your shop or website | new (Instagram Help Center) | |
+| 72 | Long-term brand ambassador deals vs one-off posts (India) | new (India-focused; sourced numbers only) | |

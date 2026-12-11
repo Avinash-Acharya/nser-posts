@@ -1,0 +1,65 @@
+{
+ "style": "paper",
+ "topic": "Regional-language dubbing and captions: one reel, many Indian languages",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://about.fb.com/news/2025/10/translate-dub-and-lip-sync-your-reels-between-hindi-and-english-now-on-instagram-and-facebook/",
+  "https://about.fb.com/news/2025/11/instagram-empowers-creators-to-go-global-with-local-voice-translations-and-fonts/",
+  "https://support.google.com/youtube/answer/6373554?hl=en"
+ ],
+ "explainer": [
+  {
+   "hi": "आपकी हिंदी रील, तमिल या तेलुगु में भी सुनाई दे, वो भी आपकी ही आवाज़ में? ये अब हो सकता है",
+   "say": "Your Hindi reel, heard in Tamil or Telugu too, in your own voice? That's possible now."
+  },
+  {
+   "hi": "सिंपल भाषा में, इंस्टाग्राम पर मेटा एआई आपकी रील को दूसरी भाषा में डब कर देता है",
+   "say": "Simply put, on Instagram, Meta AI dubs your reel into another language."
+  },
+  {
+   "hi": "हिंदी और इंग्लिश के साथ, अब बंगाली, तमिल, तेलुगु, कन्नड़ और मराठी भी",
+   "say": "Along with Hindi and English, now Bengali, Tamil, Telugu, Kannada and Marathi too."
+  },
+  {
+   "hi": "और ये फ्री है, हर पब्लिक इंस्टाग्राम अकाउंट के लिए",
+   "say": "And it's free, for every public Instagram account."
+  },
+  {
+   "hi": "सोचिए, आप जयपुर के फैशन क्रिएटर हो, और आपकी सारी रील्स हिंदी में हैं",
+   "say": "Picture it: you're a fashion creator in Jaipur, and all your reels are in Hindi."
+  },
+  {
+   "hi": "चेन्नई में कोई आपकी रील देखता है, और उसे आपकी ही आवाज़ तमिल में सुनाई देती है",
+   "say": "Someone in Chennai watches your reel and hears your own voice, in Tamil."
+  },
+  {
+   "hi": "अब गेम चेंजर, मेटा एआई आपकी आवाज़ और टोन की नकल करता है, और चाहो तो लिप सिंक भी",
+   "say": "Now the game changer: Meta AI mimics your voice and tone, and can lip sync if you want."
+  },
+  {
+   "hi": "और सबसे मज़ेदार बात, यूट्यूब शॉर्ट्स पर ऑटो कैप्शन हिंदी, तमिल, बंगाली जैसी कई भाषाओं में बनते हैं",
+   "say": "And the craziest part: YouTube Shorts make auto captions in many languages like Hindi, Tamil and Bengali."
+  },
+  {
+   "hi": "पर ध्यान रहे, ऑटो कैप्शन गलत भी हो सकते हैं, पोस्ट से पहले एक बार चेक करो",
+   "say": "But careful: auto captions can be wrong, so check them once before posting."
+  },
+  {
+   "hi": "तो पहला, अपनी रील के लिए मेटा एआई ट्रांसलेशन ऑन करो",
+   "say": "So first, turn on Meta AI translation for your reel."
+  },
+  {
+   "hi": "दूसरा, एडिट्स ऐप में देवनागरी या बंगाली फॉन्ट से अपना टेक्स्ट लोकल बनाओ",
+   "say": "Second, make your on-screen text local with Devanagari or Bengali fonts in the Edits app."
+  },
+  {
+   "hi": "एक रील, कई भाषाएँ",
+   "say": "One reel. Many languages."
+  },
+  {
+   "hi": "फॉलो करो, और ये रील उस दोस्त को भेजो जो सिर्फ एक भाषा में पोस्ट करता है",
+   "say": "Follow, and send this reel to the friend who only posts in one language."
+  }
+ ]
+}
