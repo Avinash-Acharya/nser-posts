@@ -1,0 +1,27 @@
+{
+ "style": "paper",
+ "topic": "Instagram Story Highlights: turn old stories into a permanent menu",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://business.instagram.com/blog/stories-highlights-and-archive",
+  "https://techlicious.com/tip/how-to-add-highlights-to-an-instagram-profile",
+  "https://www.digit.in/how-to/apps/how-to-create-instagram-story-highlights-step-by-step-guide.html"
+ ],
+ "explainer": [
+  {"hi": "नया फॉलोअर आपकी प्रोफाइल पर आया, और आपकी सबसे अच्छी स्टोरी कल ही गायब हो गई?", "say": "A new follower lands on your profile, and your best story disappeared yesterday?"},
+  {"hi": "सिंपल भाषा में, हाइलाइट्स मतलब वो स्टोरीज़ जो चौबीस घंटे बाद भी गायब नहीं होतीं", "say": "Simply put, highlights are stories that don't disappear after twenty-four hours."},
+  {"hi": "वो आपकी बायो के ठीक नीचे गोल बटन्स में रहती हैं, जब तक आप खुद ना हटाओ", "say": "They sit in round buttons right below your bio, until you remove them yourself."},
+  {"hi": "और इंस्टाग्राम के हिसाब से, आप जितनी चाहो उतनी हाइलाइट्स बना सकते हो", "say": "And according to Instagram, you can make as many highlights as you like."},
+  {"hi": "सोचिए, आप जयपुर से हैंडमेड ज्वेलरी बेचते हो, और रोज़ स्टोरी में नए पीस दिखाते हो", "say": "Picture it: you sell handmade jewellery from Jaipur and show new pieces in your story every day."},
+  {"hi": "पर कोई पूछे प्राइस क्या है, ऑर्डर कैसे करें, तो जवाब पुरानी स्टोरीज़ में खो चुका है", "say": "But when someone asks the price or how to order, the answer is lost in old stories."},
+  {"hi": "अब गेम चेंजर, उन स्टोरीज़ को हाइलाइट्स में डालो, और आपकी प्रोफाइल बन जाती है एक मेन्यू", "say": "Now the game changer: put those stories into highlights, and your profile becomes a menu."},
+  {"hi": "और सबसे मज़ेदार बात, आपकी पुरानी स्टोरीज़ एक प्राइवेट आर्काइव में अपने आप सेव होती हैं", "say": "And the craziest part: your old stories save automatically into a private archive."},
+  {"hi": "तो महीनों पुरानी स्टोरी से भी आज हाइलाइट बन सकती है", "say": "So even a months-old story can become a highlight today."},
+  {"hi": "तो पहला, प्रोफाइल पर न्यू वाला गोला दबाओ", "say": "So first, tap the New circle on your profile."},
+  {"hi": "दूसरा, आर्काइव से स्टोरीज़ चुनो, फिर कवर और नाम सेट करो, जैसे प्राइस या रिव्यूज़", "say": "Second, pick stories from your archive, then set a cover and a name, like Price or Reviews."},
+  {"hi": "तीसरा, आगे से हर काम की स्टोरी पर नीचे हाइलाइट बटन दबाओ", "say": "Third, from now on tap the Highlight button at the bottom of every useful story."},
+  {"hi": "स्टोरी चौबीस घंटे, हाइलाइट हमेशा", "say": "A story lasts twenty-four hours, a highlight stays."},
+  {"hi": "फॉलो करो, और ये रील उस दोस्त को भेजो जिसकी प्रोफाइल पर एक भी हाइलाइट नहीं है", "say": "Follow, and send this reel to the friend who has zero highlights on their profile."}
+ ]
+}

@@ -68,8 +68,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 61 | YouTube Shorts remix and "use this sound": riding others' videos the right way | new (YouTube Help official pages only) | used: 2026-12-11 7pm |
 | 62 | Regional-language captions and subtitles: reaching more of India | new (India-focused; official platform help pages only) | used: 2026-12-12 11am |
 | 63 | Instagram "Reels in profile grid" and pinned posts: make your profile a portfolio | new (Instagram Help Center) | used: 2026-12-12 7pm |
-| 64 | Creator collabs with brands' own Instagram accounts: what a Collab post means for reach | new (Instagram Help Center / official pages) | |
-| 65 | Instagram Stories highlights: turn old stories into a permanent menu | new (Instagram Help Center) | |
+| 64 | Creator collabs with brands' own Instagram accounts: what a Collab post means for reach | new (Instagram Help Center / official pages) | used: 2026-12-13 11am |
+| 65 | Instagram Stories highlights: turn old stories into a permanent menu | new (Instagram Help Center) || used: 2026-12-13 7pm |
 | 66 | YouTube community posts: keep subscribers warm between videos | new (YouTube Help official pages only) | |
 | 67 | Brand deal exclusivity clauses in India: what "no competitor for 30 days" costs you | new (India-focused; official/legal-aid sources only) | |
 | 68 | Instagram Reels drafts and scheduling: plan posts without posting live | new (Instagram Help Center) | |
