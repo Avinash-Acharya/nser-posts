@@ -71,7 +71,7 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 64 | Creator collabs with brands' own Instagram accounts: what a Collab post means for reach | new (Instagram Help Center / official pages) | used: 2026-12-13 11am |
 | 65 | Instagram Stories highlights: turn old stories into a permanent menu | new (Instagram Help Center) | used: 2026-12-13 7pm |
 | 66 | YouTube community posts: keep subscribers warm between videos | new (YouTube Help official pages only) | |
-| 67 | Brand deal exclusivity clauses in India: what "no competitor for 30 days" costs you | new (India-focused; official/legal-aid sources only) | |
+| 67 | Brand deal exclusivity clauses in India: what "no competitor for 30 days" costs you | new (India-focused; official/legal-aid sources only) | used: 2026-12-14 7pm |
 | 68 | Instagram Reels drafts and scheduling: plan posts without posting live | new (Instagram Help Center) | |
 | 69 | YouTube automatic dubbing: one video, many languages (India) | new (India-focused; YouTube Help official pages only) | |
 | 70 | Brand deal deliverables in India: what "1 reel + 3 stories" should really include | new (India-focused; official/legal-aid sources only) | |

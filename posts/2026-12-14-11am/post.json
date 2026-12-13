@@ -1,0 +1,26 @@
+{
+ "style": "paper",
+ "topic": "YouTube posts (community posts): keep subscribers warm between videos",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://support.google.com/youtube/answer/9409631?hl=en",
+  "https://support.google.com/youtube/answer/7124474?hl=en"
+ ],
+ "explainer": [
+  {"hi": "आपकी अगली वीडियो दो हफ्ते बाद आएगी, तब तक आपके सब्सक्राइबर्स आपको भूल तो नहीं जाएंगे?", "say": "Your next video is two weeks away. Will your subscribers forget you till then?"},
+  {"hi": "सिंपल भाषा में, यूट्यूब पोस्ट्स मतलब आपके चैनल की अपनी छोटी सी फीड, बिना वीडियो बनाए", "say": "Simply put, YouTube posts are your channel's own little feed, no video needed."},
+  {"hi": "टेक्स्ट, फोटो, जीआईएफ, पोल, क्विज़, सब कुछ पोस्ट कर सकते हो", "say": "Text, photos, GIFs, polls, quizzes, you can post all of it."},
+  {"hi": "और यूट्यूब के हिसाब से, एक पोस्ट में दस फोटो तक डाल सकते हो", "say": "And according to YouTube, one post can carry up to ten images."},
+  {"hi": "सोचिए, आप पुणे से कुकिंग चैनल चलाते हो, और अगली रेसिपी एडिट होने में एक हफ्ता लगेगा", "say": "Picture it: you run a cooking channel from Pune, and the next recipe needs a week of editing."},
+  {"hi": "तो आज एक पोल डालो, अगली वीडियो में पनीर बनाऊँ या बिरयानी?", "say": "So post a poll today: paneer or biryani in the next video?"},
+  {"hi": "अब गेम चेंजर, ये पोस्ट्स लोगों की होम फीड और सब्सक्रिप्शन फीड में भी दिख सकती हैं", "say": "Now the game changer: posts can also show up on people's home feed and Subscriptions feed."},
+  {"hi": "और सबसे मज़ेदार बात, फोटो वाली पोस्ट्स शॉर्ट्स फीड में भी दिख सकती हैं", "say": "And the craziest part: image posts can even show up in the Shorts feed."},
+  {"hi": "ऊपर से सब्सक्राइबर्स को पोस्ट का नोटिफिकेशन भी जा सकता है", "say": "On top of that, subscribers may get a notification for your post."},
+  {"hi": "तो पहला, दो वीडियोज़ के बीच एक पोल या क्विज़ डालो", "say": "So first, put a poll or quiz between two videos."},
+  {"hi": "दूसरा, पोस्ट बटन के तीर से शेड्यूल करो, तारीख और टाइम चुनो", "say": "Second, use the arrow next to Post to schedule it, pick a date and time."},
+  {"hi": "तीसरा, पोल का जीतने वाला जवाब ही अपनी अगली वीडियो बना दो", "say": "Third, turn the poll's winning answer into your next video."},
+  {"hi": "वीडियो दो हफ्ते में, पर पोस्ट आज", "say": "The video in two weeks, the post today."},
+  {"hi": "फॉलो करो, और ये रील उस यूट्यूबर दोस्त को भेजो जो वीडियोज़ के बीच गायब हो जाता है", "say": "Follow, and send this reel to the YouTuber friend who vanishes between videos."}
+ ]
+}
