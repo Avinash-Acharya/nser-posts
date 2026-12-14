@@ -1,0 +1,27 @@
+{
+ "style": "paper",
+ "topic": "Instagram Reels drafts and scheduling: plan posts without posting live",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://techcrunch.com/2022/11/08/instagram-scheduling-tool-all-professional-accounts/",
+  "https://www.searchenginejournal.com/instagram-lets-users-schedule-posts-reels-in-the-app/470502/",
+  "https://help.instagram.com/639718330257952"
+ ],
+ "explainer": [
+  {"hi": "रोज़ ठीक ग्यारह बजे रील डालने के लिए फोन लेकर बैठे रहते हो? मीटिंग में फंसे तो रील मिस?", "say": "Do you sit with your phone every day just to post at eleven sharp? Stuck in a meeting means a missed reel?"},
+  {"hi": "सिंपल भाषा में, ड्राफ्ट मतलब रील बनाकर रख लो, शेड्यूल मतलब टाइम चुन दो, बाकी इंस्टाग्राम करेगा", "say": "Simply put, a draft means make the reel and keep it; schedule means pick a time, and Instagram does the rest."},
+  {"hi": "और जब इंस्टाग्राम ने शेड्यूलिंग लॉन्च की, तब बताया कि पचहत्तर दिन पहले तक रील शेड्यूल कर सकते हो", "say": "And when Instagram launched scheduling, it said you can schedule a reel up to seventy-five days ahead."},
+  {"hi": "सोचिए, आप जयपुर से फिटनेस रील्स बनाते हो, और शूट का टाइम सिर्फ संडे को मिलता है", "say": "Picture it: you make fitness reels from Jaipur, and you only get time to shoot on Sunday."},
+  {"hi": "तो संडे को तीन रील्स शूट करो, और ड्राफ्ट में सेव कर दो", "say": "So shoot three reels on Sunday and save them as drafts."},
+  {"hi": "इंस्टाग्राम के हिसाब से, ड्राफ्ट आप अपने अकाउंट में या कैमरा रोल में सेव कर सकते हो", "say": "According to Instagram, you can save a draft to your account or to your camera roll."},
+  {"hi": "अब गेम चेंजर, शेयर करने से पहले एडवांस्ड सेटिंग्स खोलो, और शेड्यूल चुनो", "say": "Now the game changer: before sharing, open Advanced settings and choose Schedule."},
+  {"hi": "तारीख और टाइम चुनो, और फोन साइड में रख दो", "say": "Pick the date and time, and put the phone aside."},
+  {"hi": "और सबसे मज़ेदार बात, शेड्यूल की हुई रील को री-शेड्यूल, अभी शेयर, या डिलीट भी कर सकते हो", "say": "And the craziest part: a scheduled reel can be rescheduled, shared right now, or deleted."},
+  {"hi": "तो पहला, हफ्ते में एक दिन, सारी रील्स एक साथ शूट करो", "say": "So first, shoot all your reels together on one day of the week."},
+  {"hi": "दूसरा, हर रील उस टाइम पर शेड्यूल करो जब ऑडियंस ऑनलाइन हो", "say": "Second, schedule each reel for when your audience is online."},
+  {"hi": "तीसरा, शेड्यूल्ड कंटेंट रोज़ एक बार चेक करो", "say": "Third, check your scheduled content once a day."},
+  {"hi": "रील बनी संडे को, पर पोस्ट हुई ठीक ग्यारह बजे", "say": "Made on Sunday, posted at eleven sharp."},
+  {"hi": "फॉलो करो, और ये रील उस दोस्त को भेजो जो पोस्ट करना भूल जाता है", "say": "Follow, and send this reel to the friend who forgets to post."}
+ ]
+}

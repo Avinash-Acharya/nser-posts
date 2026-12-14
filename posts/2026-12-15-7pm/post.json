@@ -1,0 +1,25 @@
+{
+ "style": "paper",
+ "topic": "YouTube automatic dubbing: one video, many languages (India)",
+ "captions": false,
+ "music": "bed",
+ "sources": [
+  "https://support.google.com/youtube/answer/15569972?hl=en"
+ ],
+ "explainer": [
+  {"hi": "आपकी वीडियो इंग्लिश में है, तो सिर्फ हिंदी या तमिल समझने वाले स्क्रॉल कर जाएंगे ना?", "say": "Your video is in English, so people who only understand Hindi or Tamil will scroll past, right?"},
+  {"hi": "सिंपल भाषा में, ऑटोमैटिक डबिंग मतलब यूट्यूब खुद आपकी वीडियो का दूसरी भाषा में ऑडियो ट्रैक बनाता है", "say": "Simply put, automatic dubbing means YouTube itself makes an audio track of your video in another language."},
+  {"hi": "यूट्यूब हेल्प के हिसाब से, इंग्लिश वीडियो की हिंदी, तमिल, तेलुगु, मलयालम, बंगाली और पंजाबी डब बन सकती है", "say": "According to YouTube Help, an English video can get Hindi, Tamil, Telugu, Malayalam, Bengali and Punjabi dubs."},
+  {"hi": "और उल्टा भी, हिंदी वीडियो की इंग्लिश और बंगाली डब बन सकती है", "say": "And the other way too: a Hindi video can get English and Bengali dubs."},
+  {"hi": "सोचिए, आप चेन्नई से इंग्लिश में फोन रिव्यू बनाते हो", "say": "Picture it: you make phone reviews in English from Chennai."},
+  {"hi": "अब दर्शक वही वीडियो अपनी भाषा में सुन सकते हैं, और ओरिजिनल पर वापस भी जा सकते हैं", "say": "Now viewers can hear that same video in their own language, and switch back to the original."},
+  {"hi": "अब गेम चेंजर, एलिजिबल क्रिएटर्स के लिए ये फीचर डिफ़ॉल्ट से ऑन होता है", "say": "Now the game changer: for eligible creators this feature is on by default."},
+  {"hi": "और सबसे मज़ेदार बात, कुछ भाषाओं में एक्सप्रेसिव स्पीच आपकी आवाज़ की पिच और टोन कॉपी करता है", "say": "And the craziest part: in some languages, expressive speech copies your voice's pitch and tone."},
+  {"hi": "पर ध्यान दो, डब में गलतियाँ हो सकती हैं, और आप उसे एडिट नहीं कर सकते", "say": "But careful: dubs can have mistakes, and you can't edit them."},
+  {"hi": "तो पहला, अपलोड से पहले वीडियो की सही भाषा सेट करो", "say": "So first, set the right video language before you upload."},
+  {"hi": "दूसरा, सेटिंग्स में पब्लिश मैनुअली चुनो, ताकि हर डब पहले खुद सुन सको", "say": "Second, choose Publish manually in settings so you can listen to each dub first."},
+  {"hi": "तीसरा, कोई डब गलत लगे, तो कंप्यूटर पर स्टूडियो से अनपब्लिश या डिलीट करो", "say": "Third, if a dub sounds wrong, unpublish or delete it in Studio on a computer."},
+  {"hi": "वीडियो एक, भाषाएँ कई", "say": "One video, many languages."},
+  {"hi": "फॉलो करो, और ये रील उस यूट्यूबर दोस्त को भेजो जो एक ही भाषा में अटका है", "say": "Follow, and send this reel to the YouTuber friend stuck in one language."}
+ ]
+}
