@@ -74,8 +74,8 @@ what was posted 3-11 Nov (new script, new shots; the old post.json in posts/2026
 | 67 | Brand deal exclusivity clauses in India: what "no competitor for 30 days" costs you | new (India-focused; official/legal-aid sources only) | used: 2026-12-14 7pm |
 | 68 | Instagram Reels drafts and scheduling: plan posts without posting live | new (Instagram Help Center) | used: 2026-12-15 11am |
 | 69 | YouTube automatic dubbing: one video, many languages (India) | new (India-focused; YouTube Help official pages only) | used: 2026-12-15 7pm |
-| 70 | Brand deal deliverables in India: what "1 reel + 3 stories" should really include | new (India-focused; official/legal-aid sources only) | |
-| 71 | Instagram Stories links: sending followers to your shop or website | new (Instagram Help Center) | |
+| 70 | Brand deal deliverables in India: what "1 reel + 3 stories" should really include | new (India-focused; official/legal-aid sources only) | used: 2026-12-16 11am |
+| 71 | Instagram Stories links: sending followers to your shop or website | new (Instagram Help Center) | used: 2026-12-16 7pm |
 | 72 | Long-term brand ambassador deals vs one-off posts (India) | new (India-focused; sourced numbers only) | |
 | 73 | YouTube Shorts thumbnails and titles: what viewers see before they tap | new (YouTube Help official pages only) | |
 | 74 | Brand deal revisions in India: how many edits are fair and how to put it in writing | new (India-focused; official/legal-aid sources only) | |
